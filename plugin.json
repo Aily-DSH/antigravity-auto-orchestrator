@@ -1,0 +1,18 @@
+{
+  "name": "auto-orchestrator",
+  "displayName": "Auto Orchestrator (智能编排路由)",
+  "version": "1.0.0",
+  "description": "全局智能任务编排插件：借鉴 DeepSeek Super Agent 门禁与职责分离理念，在主代理直做、invoke_subagent、run_workflow（Python 并行编排）与 Swarm 蜂群协作之间自动判定并合法触发，无需每次手动输入 /swarm。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Aily-DSH",
+    "url": "https://github.com/Aily-DSH"
+  },
+  "homepage": "https://github.com/Aily-DSH/antigravity-auto-orchestrator",
+  "repository": "https://github.com/Aily-DSH/antigravity-auto-orchestrator",
+  "suggestedPrompts": [
+    "分析当前任务的拆分拓扑，自动选择直做 / subagent / run_workflow / swarm 并执行",
+    "把这项跨模块并行改造用 Swarm 蜂群拆给独立工作树工人并配独立验收",
+    "用 run_workflow 对多个模块批量做结构化巡检并汇总报告"
+  ]
+}

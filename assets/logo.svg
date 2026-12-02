@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer subtle ring / boundary with ~10% margin -->
+  <circle cx="64" cy="64" r="50" stroke="#64748B" stroke-width="2" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+  <!-- Connecting routing edges from central router (64, 30) to 3 tier nodes -->
+  <path d="M64 38 L28 84" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M64 38 L64 88" stroke="#818CF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M64 38 L100 84" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Swarm mesh interconnections on Tier 3 -->
+  <path d="M90 88 L110 88 M94 78 L106 96 M106 78 L94 96" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <!-- Central Router Node (Orchestrator Gate) -->
+  <circle cx="64" cy="30" r="12" fill="#0F172A" stroke="#38BDF8" stroke-width="3.5"/>
+  <circle cx="64" cy="30" r="4.5" fill="#38BDF8"/>
+  <!-- Tier 1: Subagent Node (Left) -->
+  <circle cx="28" cy="88" r="10" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="28" cy="88" r="3.5" fill="#38BDF8"/>
+  <!-- Tier 2: Workflow Pipeline Node (Center) -->
+  <rect x="53" y="77" width="22" height="22" rx="5" fill="#0F172A" stroke="#818CF8" stroke-width="3"/>
+  <path d="M58 88 H70 M66 84 L70 88 L66 92" stroke="#818CF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tier 3: Swarm Mesh Node (Right) -->
+  <circle cx="100" cy="88" r="11" fill="#0F172A" stroke="#34D399" stroke-width="3"/>
+  <circle cx="96" cy="85" r="2.2" fill="#34D399"/>
+  <circle cx="104" cy="85" r="2.2" fill="#34D399"/>
+  <circle cx="100" cy="92" r="2.2" fill="#34D399"/>
+</svg>
